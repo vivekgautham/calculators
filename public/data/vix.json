@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-05T03:10:52.933Z",
+  "updatedAt": "2026-12-08T07:19:31.492Z",
   "seriesId": "VIXCLS",
   "name": "CBOE Volatility Index: VIX",
-  "date": "2026-12-04",
-  "value": 21.67,
+  "date": "2026-12-07",
+  "value": 23.26,
   "source": "https://finance.yahoo.com/quote/%5EVIX"
 }
