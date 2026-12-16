@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-15T15:48:39.290Z",
+  "updatedAt": "2026-12-16T09:38:48.768Z",
   "seriesId": "SP500",
   "name": "S&P 500",
   "date": "2026-12-15",
-  "value": 6955.46,
-  "source": "https://finance.yahoo.com/quote/%5EGSPC"
+  "value": 6893.46,
+  "source": "https://fred.stlouisfed.org/series/sp500"
 }
