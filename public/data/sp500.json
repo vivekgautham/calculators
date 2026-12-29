@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T01:52:50.991Z",
+  "updatedAt": "2026-12-29T04:02:39.963Z",
   "seriesId": "SP500",
   "name": "S&P 500",
-  "date": "2026-12-24",
-  "value": 7430.93,
+  "date": "2026-12-28",
+  "value": 7418.97,
   "source": "https://finance.yahoo.com/quote/%5EGSPC"
 }
